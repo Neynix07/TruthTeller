@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "965700092731",
+    "project_id": "kitahack-24e64",
+    "storage_bucket": "kitahack-24e64.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:965700092731:android:b9699b96d1fd85a9a52d1e",
+        "android_client_info": {
+          "package_name": "com.example.kitahack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAC66Pob6_e2G-W49ooo-ZQd2SjbobUT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:965700092731:android:966d372c1a12aa07a52d1e",
+        "android_client_info": {
+          "package_name": "com.example.truth_teller"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAC66Pob6_e2G-W49ooo-ZQd2SjbobUT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

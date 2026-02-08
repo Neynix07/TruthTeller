@@ -1,0 +1,28 @@
+name: truth_teller
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Your added packages
+  http: ^1.2.0
+  webfeed: ^0.7.0
+  google_generative_ai: ^0.4.0
+  firebase_core: ^4.4.0
+  cloud_firestore: ^6.1.2
+  url_launcher: ^6.2.0
+  intl: ^0.17.0  # Downgraded to 0.17.0 for webfeed compatibility
+  webview_flutter: ^4.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
