@@ -126,6 +126,9 @@ By introducing shared cloud-based verification caching through Firebase Firestor
 * Dart HTTP client
 * Material UI Components
 
+### 4.5 System Architecture Diagram
+<img width="1536" height="1024" alt="TruthTeller System Architecture" src="https://github.com/user-attachments/assets/39b67093-4fad-4c71-82b1-4f84c7a7715d" />
+
 ## 5.0 Implementation Details & Innovation
 ### 5.1 System Architecture
 #### Frontend Layer (Flutter)
@@ -240,3 +243,4 @@ flutter run -d android
 
 ## 📄 License
 Distributed under the MIT License. See LICENSE for more information.
+
